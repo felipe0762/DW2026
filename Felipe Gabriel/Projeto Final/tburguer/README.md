@@ -5,10 +5,9 @@ O projeto parte do `tburguer` (hamburgueria) e foi **totalmente convertido** par
 
 | | Link |
 |---|---|
-| 🌐 Site (Vercel) | **``** |
-| 🗄️ API mock (json-server) | **``** (ex.: `/menu`, `/pedidos`) |
+| 🌐 Site (Vercel) | **`https://dw2026-tburguer-52z4.vercel.app`** |
+| 🗄️ API mock (json-server) | **`https://t-burguer-seven.vercel.app`**  |
 
-> Os links acima são preenchidos depois do deploy (passo a passo na seção [Publicação](#publicação)).
 
 ---
 
